@@ -14,3 +14,17 @@ The player's success is determined by their ability to influence others, command
 The player can potentially access magic, but it is extremely dangerous and will likely have consequences for their character and their bloodline. It is nearly impossible to gain the upper hand over the cosmic deities that are the source of magic itself. Magic is very powerful for controlling others and interacting with the mundane world, but can easily backfire and cause harm to the player and their allies.
 
 Trying to maintain power and influence in the mundane world is a constant struggle, and the player must balance their ambitions with the realities of their society and the threats posed by the cosmic deities.
+
+## Features
+
+**Dialog Focused**: The game is heavily focused on dialogue and player choice, with branching paths and multiple endings based on the player's decisions.
+
+**Negotiation, Intrigue, and Influence**: The player must navigate the complex social and political landscape of their world, using their influence and negotiation skills to achieve their goals.
+
+***Resource Management**: The player must manage their wealth, property, power, and influence, making strategic decisions to maintain their position in society.
+
+**Military Logistics and Strategy**: The player must also manage their military forces, making strategic decisions about when and where to deploy them in order to protect their lands and interests.
+
+**Magic, Curses, Rituals, and Enchantments**: The player can potentially gain access to a court mage, or connect with external magical institutions like mages guilds or cults, but must be careful about the consequences of using magic, as it can be dangerous and unpredictable.
+
+**Agents and Heroes**: The player can recruit and manage agents and heroes to help them achieve their goals, but must be careful about their loyalty and motivations.
