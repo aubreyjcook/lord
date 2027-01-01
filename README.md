@@ -28,3 +28,5 @@ Trying to maintain power and influence in the mundane world is a constant strugg
 **Magic, Curses, Rituals, and Enchantments**: The player can potentially gain access to a court mage, or connect with external magical institutions like mages guilds or cults, but must be careful about the consequences of using magic, as it can be dangerous and unpredictable.
 
 **Agents and Heroes**: The player can recruit and manage agents and heroes to help them achieve their goals, but must be careful about their loyalty and motivations.
+
+**Loyalty and Self-Enrichment:** A central conflict in the players motivations will be the loyalty they have for their own family members vs enriching themselves. They will be able to prioritize one or the other in certain actions and circumstances, potentially causing harm to their own family while enriching themselves or making self sacrifices for the sake of those in their family that are important to them. In the beginning certain family members will be helpful and supportive of the player but as things go on the loyalty the player has to them will be tested.
